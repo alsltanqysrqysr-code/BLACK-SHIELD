@@ -6,6 +6,7 @@ plugins {
 
 android {
     namespace = "com.blackshield.app"
+
     compileSdk = flutter.compileSdkVersion
     ndkVersion = flutter.ndkVersion
 
