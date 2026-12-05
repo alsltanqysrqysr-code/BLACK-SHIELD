@@ -62,7 +62,7 @@ class _DashboardPageState extends State<DashboardPage> {
               : 'لم يتم تفعيل الحماية الفعلية بعد',
             trailing: Switch(
               value: protectionEnabled,
-              activeColor: red,
+              activeThumbColor: red,
               onChanged: (v) => setState(() => protectionEnabled = v),
             ),
           ),
